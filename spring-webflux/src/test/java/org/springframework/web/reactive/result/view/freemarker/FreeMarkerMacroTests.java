@@ -128,7 +128,7 @@ class FreeMarkerMacroTests {
 	}
 
 	@Test
-	@DisabledForJreRange(min = JRE.JAVA_21)
+	@DisabledForJreRange(min = JRE.JAVA_17, disabledReason = "Fails on JDK 17.0.14+ due to a JDK behavior change; removed upstream in spring-framework ebd80bdd6c")
 	public void age() throws Exception {
 		testMacroOutput("AGE", "99");
 	}
